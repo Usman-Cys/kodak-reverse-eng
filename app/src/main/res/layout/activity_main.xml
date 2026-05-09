@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PARTYBOX PHOTOBOOTH"
+        android:textColor="#FF00AA"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnEvents"
+            android:layout_width="380dp"
+            android:layout_height="90dp"
+            android:text="MY EVENTS"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:backgroundTint="#FF00AA"
+            android:stateListAnimator="@null"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnGallery"
+            android:layout_width="380dp"
+            android:layout_height="90dp"
+            android:text="GALLERY"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:backgroundTint="#FF00AA"
+            android:stateListAnimator="@null"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="380dp"
+            android:layout_height="90dp"
+            android:text="SETTINGS"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:backgroundTint="#FF00AA"
+            android:stateListAnimator="@null"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnPrinterStatus"
+            android:layout_width="380dp"
+            android:layout_height="90dp"
+            android:text="PRINTER STATUS"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:backgroundTint="#FF00AA"
+            android:stateListAnimator="@null"/>
+
+    </LinearLayout>
+
+    <!-- WiFi Settings button anchored to bottom-right corner -->
+    <Button
+        android:id="@+id/btnWifi"
+        android:layout_width="130dp"
+        android:layout_height="60dp"
+        android:text="WiFi"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#222222"
+        android:stateListAnimator="@null"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp"/>
+
+</RelativeLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="110dp"
+    android:layout_height="match_parent"
+    android:padding="6dp">
+
+    <!--
+        Grey background is visible through the transparent areas of the frame PNG,
+        making it easy to see which parts of the frame are opaque vs transparent.
+    -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#444444"/>
+
+    <ImageView
+        android:id="@+id/ivFrameThumb"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"/>
+
+    <!--
+        tvFrameName kept in the layout so the adapter reference compiles,
+        but hidden — thumbnails are identified visually, not by filename label.
+    -->
+    <TextView
+        android:id="@+id/tvFrameName"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"/>
+
+</FrameLayout>

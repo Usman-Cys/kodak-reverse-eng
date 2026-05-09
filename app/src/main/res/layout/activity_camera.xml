@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <View
+        android:id="@+id/flashOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFF"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvGetReady"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GET READY!"
+        android:textColor="#FF0099"
+        android:textSize="52sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:visibility="gone"
+        android:layout_centerInParent="true"/>
+
+    <TextView
+        android:id="@+id/tvCountdown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="130sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        android:layout_centerInParent="true"/>
+
+    <SeekBar
+        android:id="@+id/sbRingLightBrightness"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/bottomControlBar"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="16dp"
+        android:max="100"
+        android:progress="0"
+        android:visibility="gone"
+        android:thumbTint="#FF0099"
+        android:progressTint="#FF0099"/>
+
+    <LinearLayout
+        android:id="@+id/bottomControlBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:padding="24dp"
+        android:background="#AA000000">
+
+        <Button
+            android:id="@+id/btnFlash"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:text="⚡"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:backgroundTint="#444444"
+            android:stateListAnimator="@null"
+            android:layout_marginEnd="16dp"/>
+
+        <Button
+            android:id="@+id/btnCapture"
+            android:layout_width="220dp"
+            android:layout_height="65dp"
+            android:text="TAKE PHOTO"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.2"
+            android:backgroundTint="#FF0099"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnRingLight"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:text="◎"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:backgroundTint="#444444"
+            android:stateListAnimator="@null"
+            android:layout_marginStart="16dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

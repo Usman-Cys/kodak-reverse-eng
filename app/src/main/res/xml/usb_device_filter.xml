@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    USB device filter for auto-permission grant on kiosk boot.
+
+    HOW TO FIND YOUR VID / PID
+    ───────────────────────────
+    1. Connect both USB devices to the tablet.
+    2. Run: adb shell "cat /proc/bus/usb/devices | grep -E 'Vendor|Product'"
+       — or —
+       Install the free "USB Device Info" app from the Play Store and read the
+       Vendor ID (idVendor) and Product ID (idProduct) for each device.
+    3. Convert the hex values to decimal and replace the placeholders below.
+       Example: idVendor=1A86 idProduct=7523 → vendor-id="6790" product-id="29987"
+
+    IMPORTANT: vendor-id and product-id values here are DECIMAL, not hex.
+    Common chips:
+      CH340/CH341  USB-serial: vendor-id="6790"  product-id="29987"  (0x1A86 / 0x7523)
+      FTDI FT232R            : vendor-id="1027"   product-id="24577"  (0x0403 / 0x6001)
+      CP2102 Silicon Labs    : vendor-id="4292"   product-id="60000"  (0x10C4 / 0xEA60)
+      Prolific PL2303        : vendor-id="1659"   product-id="8963"   (0x067B / 0x2303)
+-->
+<resources>
+    <!-- TODO: Replace with actual ring-light controller VID/PID -->
+    <usb-device vendor-id="6790" product-id="29987" />
+
+    <!-- TODO: Replace with actual thermal printer VID/PID -->
+    <usb-device vendor-id="1027" product-id="24577" />
+</resources>

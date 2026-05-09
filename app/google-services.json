@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "574633737355",
+    "project_id": "photobox-photobooth",
+    "storage_bucket": "photobox-photobooth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:574633737355:android:99d9a165fdcb9aa782a88e",
+        "android_client_info": {
+          "package_name": "com.partybox.photobooth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvGpIAtwDHsWRpaZux5gVP7_ix0Iuj278"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

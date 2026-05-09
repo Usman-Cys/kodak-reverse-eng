@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv sync *)",
+      "Bash(.venv/Scripts/mempalace.exe --help)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe --help)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe init /c/Users/incor/Desktop/PartyBoxPhotobooth2)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe init --help)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe init /c/Users/incor/Desktop/PartyBoxPhotobooth2 --yes --no-llm)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe mine /c/Users/incor/Desktop/PartyBoxPhotobooth2)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe mine \"/c/Users/incor/.claude/projects/C--Users-incor-Desktop-PartyBoxPhotobooth2\" --mode convos --wing partyboxphotobooth2)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe mcp)",
+      "Bash(claude mcp *)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe status)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/mempalace.exe search \"MCU serial port\" --wing partyboxphotobooth2)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}
